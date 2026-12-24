@@ -1,0 +1,16 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="club-nav" aria-label="Primary navigation">
+        <a class="site-title" href="{{ '/' | relative_url }}">{{ site.masthead_title | default: site.title | escape }}</a>
+        <ul class="club-nav__links">
+          {% for link in site.data.navigation.main %}
+            <li class="masthead__menu-item">
+              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description | escape }}"{% endif %}{% if link.target %} target="{{ link.target | escape }}"{% endif %}>{{ link.title | escape }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>

@@ -1,10 +1,30 @@
+title: Guadalupe Valley Amateur Radio Club
 name: Guadalupe Valley Amateur Radio Club
+url: https://gvarc.org
+baseurl: ""
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: default
 markdown: kramdown
-highlighter: pygments
+highlighter: rouge
 paginate: 5
 paginate_path: "/news/page:num"
 plugins:
-        - jekyll-paginate
-
-
-
+  - jekyll-paginate
+  - jekyll-include-cache
+analytics:
+  provider: google-gtag
+  google:
+    tracking_id: G-6TV78Q6WTY
+exclude:
+  - README.md
+  - MIGRATION.md
+  - scripts
+head_scripts:
+  - /js/vendor/jquery.js
+  - /js/vendor/custom.modernizr.js
+  - /js/foundation.min.js
+  - /js/club.js
+footer_scripts:
+  - /assets/js/main.min.js
+after_footer_scripts:
+  - /js/club-theme.js

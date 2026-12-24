@@ -1,0 +1,17 @@
+main:
+  - title: News
+    url: /news/
+  - title: About Us
+    url: /about/
+  - title: Radio Ops
+    url: /rfops/
+  - title: Testing
+    url: /testing/
+  - title: Study Info
+    url: /testing/study.html
+  - title: Event Calendar
+    url: /calendar/
+  - title: Photos
+    url: /photos/
+  - title: Contact Us
+    url: /contact/

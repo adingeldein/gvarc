@@ -1,35 +1,25 @@
 ---
 title: Home
-layout: default
+layout: club
 ---
 
 <div class="row">
-  <div class="large-12 columns">
+  <div class="large-12 columns slideshow-column">
     <div class="slideshow-wrapper">
       <div class="preloader"></div>
+      {% assign slideshow = site.data.photos | where: "id", "slideshow-photos" | first %}
       <ul data-orbit data-options="bullets:false">
+        {% for photo in slideshow.items %}
         <li>
-          <img src="/img/WD5GQT_KF5ADE_extra.jpg" alt="slider content">
-          <div class="orbit-caption">WD5GQT presents KF5ADE with his Extra Class CSSE after a
-            special test session. Congrats Nick!</div>
+          <div class="slide-photo-stage">
+            <div class="photo-crop" style="--photo-ratio: {{ photo.display_crop.ratio }}; --image-width: {{ photo.display_crop.image_width }}%; --image-left: {{ photo.display_crop.image_left }}%;">
+              <img src="{{ photo.image | relative_url }}" alt="{{ photo.caption | escape }}">
+            </div>
+          </div>
+          <div class="orbit-caption">{{ photo.caption }}</div>
         </li>
-        <li>
-          <img src="/img/EOCexcer.jpg" alt="slider content">
-          <div class="orbit-caption">WD5GQT and K5USN run the ESSN at the Comal County EOC</div>
-        </li>
-        <li>
-          <img src="/img/2015WurstSwapmeet1.jpg" alt="slider content">
-          <div class="orbit-caption">Hams gather to peddle their wares at the GVARC Wurst Ever Swap Meet.</div>
-        </li>
-        <li>
-          <img src="/img/2015WurstSwapmeet2.jpg" alt="slider content">
-          <div class="orbit-caption">They came from far and wide on a crisp February Morning.</div>
-        </li>
-        <li>
-          <img src="/img/SkipandCale.jpg" alt="slider content">
-          <div class="orbit-caption">WB4DAD and K5ZMB enjoy a Field Day Beer</div>
-        </li>
-       </ul>
+        {% endfor %}
+      </ul>
     </div>
   </div>
 </div>

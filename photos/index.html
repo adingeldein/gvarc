@@ -1,0 +1,29 @@
+---
+title: Photos
+layout: club
+---
+<p>Explore the GVARC photo archive. Select an image to view it full size, then use the arrows to browse.</p>
+<nav class="photo-albums" aria-label="Photo collections">
+  {% for album in site.data.photos %}<a href="#{{ album.id }}">{{ album.title }} ({{ album.items | size }})</a>{% endfor %}
+</nav>
+{% for album in site.data.photos %}
+<section class="photo-collection" aria-labelledby="{{ album.id }}">
+  <h2 id="{{ album.id }}">{{ album.title }}</h2>
+  <p>{{ album.description }}</p>
+  <div class="photo-grid">
+    {% for photo in album.items %}
+    <figure>
+      <a class="image-popup" href="{{ photo.image | relative_url }}" title="{{ photo.caption | escape }}">
+        {% if photo.display_crop %}
+        <span class="gallery-photo-stage">
+          <span class="photo-crop" style="--photo-ratio: {{ photo.display_crop.ratio }}; --image-width: {{ photo.display_crop.image_width }}%; --image-left: {{ photo.display_crop.image_left }}%;">
+        {% endif %}
+        <img src="{{ photo.thumbnail | default: photo.image | relative_url }}" alt="{{ photo.caption | escape }}" loading="lazy" decoding="async">
+        {% if photo.display_crop %}</span></span>{% endif %}
+      </a>
+      <figcaption>{{ photo.caption }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
