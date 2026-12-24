@@ -1,33 +1,20 @@
-gvarc
-=====
+# GVARC
 
-Website for the Guadalupe Valley Amateur Radio Club.
+Website for the Guadalupe Valley Amateur Radio Club, built with Jekyll 4.4.1 and Minimal Mistakes. The initial migration retains Foundation 5.5 components inside the existing content area.
 
-The site is published using Jekyll and uses Zurb Foundation.
+Use Ruby 3.3 (the migration was tested with 3.3.14) and Bundler 2.5.23. The macOS system Ruby 2.6 is too old for these dependencies.
 
-#### Current Jekyll Version: 4.4.1
-#### Current Foundation Version: 5.5.0
+```sh
+gem install bundler -v 2.5.23
+bundle install
+bundle exec jekyll build
+bundle exec jekyll serve
+```
 
-Getting started
----------------
+Open <http://127.0.0.1:4000>. Restart Jekyll after changing `_config.yml`.
 
-1. Install Ruby and Bundler if needed:
-   ```sh
-   gem install bundler
-   ```
-2. Install dependencies:
-   ```sh
-   bundle install
-   ```
-3. Build and serve the site locally:
-   ```sh
-   bundle exec jekyll serve
-   ```
-4. Open the site at `http://127.0.0.1:4000`.
+Navigation is in `_data/navigation.yml`. The `club` layout wraps legacy content in the theme's `single` layout. Foundation CSS is scoped under `.club-content`; its head metadata rules remain global because Foundation reads them for initialization. Legacy templates are retained in `_includes/legacy` for reference.
 
-Notes
------
+News still uses `jekyll-paginate`, five posts per page, and the existing `/news/page:num` URLs. Existing content uses root-relative URLs; subpath hosting needs a separate URL migration.
 
-- The site uses `jekyll-paginate` for news pagination.
-- If you deploy the site under a subpath, set `baseurl` in `_config.yml` and update asset paths.
-
+See [MIGRATION.md](MIGRATION.md) for baseline results, verification, and remaining limitations.

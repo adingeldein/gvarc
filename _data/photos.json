@@ -1,0 +1,290 @@
+[
+  {
+    "id": "slideshow-photos",
+    "title": "Homepage Slideshow Photos",
+    "description": "Photos featured in the homepage slideshow.",
+    "items": [
+      {
+        "image": "/img/G5RVHanging.jpg",
+        "caption": "Working on an antenna at a club gathering",
+        "display_crop": {
+          "ratio": 1.336,
+          "image_width": 179.64072,
+          "image_left": -39.82036
+        }
+      },
+      {
+        "image": "/img/soldering.jpg",
+        "caption": "Soldering connections at the workbench",
+        "display_crop": {
+          "ratio": 1.336,
+          "image_width": 179.64072,
+          "image_left": -39.82036
+        }
+      },
+      {
+        "image": "/img/KC5HUG_beacon_slider.png",
+        "caption": "The KC5HUG 6-meter beacon enclosure",
+        "display_crop": {
+          "ratio": 1.0,
+          "image_width": 240.0,
+          "image_left": -70.0
+        }
+      },
+      {
+        "image": "/img/KA5WJY_WQ5C.jpg",
+        "caption": "KA5WJY and WQ5C with a license examination certificate",
+        "display_crop": {
+          "ratio": 1.336,
+          "image_width": 179.64072,
+          "image_left": -39.82036
+        }
+      },
+      {
+        "image": "/img/KF5WWK_K5GST.jpg",
+        "caption": "KF5WWK and K5GST with a license examination certificate",
+        "display_crop": {
+          "ratio": 1.22,
+          "image_width": 196.72131,
+          "image_left": -48.36066
+        }
+      },
+      {
+        "image": "/img/KG7PHX_WD5GQT.jpg",
+        "caption": "KG7PHX and WD5GQT after a license examination",
+        "display_crop": {
+          "ratio": 1.508,
+          "image_width": 159.15119,
+          "image_left": -29.5756
+        }
+      },
+      {
+        "image": "/img/WD5GQT_KF5ADE_extra.jpg",
+        "caption": "WD5GQT presents Nick (KF5ADE) with an Extra Class certificate after a special test session",
+        "display_crop": {
+          "ratio": 0.936,
+          "image_width": 256.41026,
+          "image_left": -78.20513
+        }
+      },
+      {
+        "image": "/img/SkipandCale.jpg",
+        "caption": "Skip and Cale (WB4DAD and K5ZMB) enjoy a beer at Field Day",
+        "display_crop": {
+          "ratio": 1.736,
+          "image_width": 138.24885,
+          "image_left": -19.12442
+        }
+      }
+    ]
+  },
+  {
+    "id": "field-day-2014",
+    "title": "2014 Field Day",
+    "description": "All 31 photos from the 2014 Field Day collection.",
+    "items": [
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-1.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-1.jpg",
+        "caption": "Gathering equipment for antenna setup — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-2.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-2.jpg",
+        "caption": "Getting ready to raise the antenna mast — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-3.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-3.jpg",
+        "caption": "Positioning the antenna mast and support lines — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-4.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-4.jpg",
+        "caption": "Raising the mast together — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-5.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-5.jpg",
+        "caption": "Guiding the antenna mast into position — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-6.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-6.jpg",
+        "caption": "Steadying the mast and support lines — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-7.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-7.jpg",
+        "caption": "Working on antenna setup — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-8.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-8.jpg",
+        "caption": "Enjoying a break by the truck — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-9.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-9.jpg",
+        "caption": "Gathering around the outdoor tables — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-10.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-10.jpg",
+        "caption": "Sharing conversation over lunch — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-11.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-11.jpg",
+        "caption": "Relaxing at a picnic table — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-12.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-12.jpg",
+        "caption": "Visiting in the shade — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-13.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-13.jpg",
+        "caption": "Checking in at the outdoor table — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-14.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-14.jpg",
+        "caption": "License examinations under the canopy — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-15.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-15.jpg",
+        "caption": "Taking a well-earned break — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-16.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-16.jpg",
+        "caption": "Gathering under the trees — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-17.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-17.jpg",
+        "caption": "Conversation in the shade — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-18.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-18.jpg",
+        "caption": "Celebrating a successful license examination — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-19.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-19.jpg",
+        "caption": "Slicing food for the Field Day meal — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-20.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-20.jpg",
+        "caption": "Preparing lunch at the outdoor tables — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-21.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-21.jpg",
+        "caption": "Radio operations under the canopy — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-22.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-22.jpg",
+        "caption": "A visit to the operating tent — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-23.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-23.jpg",
+        "caption": "Operators at the radio station — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-24.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-24.jpg",
+        "caption": "Foil-wrapped food on the grill — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-25.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-25.jpg",
+        "caption": "Food cooking over the coals — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-26.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-26.jpg",
+        "caption": "Chicken roasting on the grill — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-27.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-27.jpg",
+        "caption": "Tending the grill — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-28.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-28.jpg",
+        "caption": "Preparing food at the outdoor table — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-29.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-29.jpg",
+        "caption": "A view of the Field Day gathering — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-30.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-30.jpg",
+        "caption": "A tractor parked beside the Field Day site — Field Day 2014"
+      },
+      {
+        "image": "/img/2014_FieldDay/FieldDay14-31.jpg",
+        "thumbnail": "/img/2014_FieldDay/thumb_FieldDay14-31.jpg",
+        "caption": "Cooking and conversation by the grills — Field Day 2014"
+      }
+    ]
+  },
+  {
+    "id": "club-archive",
+    "title": "Miscellaneous Club Photos",
+    "description": "Club gatherings, radio operations, and equipment from the website archive.",
+    "items": [
+      {
+        "image": "/img/2013_PreTDG.jpg",
+        "caption": "Gathering before the 2013 Tour de Gruene"
+      },
+      {
+        "image": "/img/2015WurstSwapmeet1.jpg",
+        "caption": "Browsing the tailgate displays at the 2015 Wurst Ever Swap Meet"
+      },
+      {
+        "image": "/img/2015WurstSwapmeet2.jpg",
+        "caption": "Catching up with fellow hams at the 2015 Wurst Ever Swap Meet"
+      },
+      {
+        "image": "/img/2015WurstSwapmeet3.jpg",
+        "caption": "Radios and equipment on display at the 2015 Wurst Ever Swap Meet"
+      },
+      {
+        "image": "/img/daytonants.jpg",
+        "caption": "A vehicle loaded with antennas at Dayton"
+      },
+      {
+        "image": "/img/6mbeacon_antenna.png",
+        "caption": "Antennas at the 6-meter beacon station"
+      },
+      {
+        "image": "/img/KC5HUG_beacon.jpg",
+        "caption": "A closer look inside the KC5HUG 6-meter beacon"
+      },
+      {
+        "image": "/img/EOCexcer.jpg",
+        "caption": "WD5GQT and K5USN operate the Emergency Services Support Net at the Comal County EOC"
+      },
+      {
+        "image": "/img/KA5WJY_WQ5C.png",
+        "caption": "KA5WJY and WQ5C with a license examination certificate"
+      },
+      {
+        "image": "/img/2013_fieldday.jpg",
+        "caption": "Relaxing in the shade at Field Day 2013"
+      }
+    ]
+  }
+]

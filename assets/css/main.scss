@@ -1,0 +1,195 @@
+---
+---
+@charset "utf-8";
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+// Keep legacy Foundation content rules away from the theme navigation and shell.
+.club-content {
+  @import "club-foundation";
+  iframe { max-width: 100%; }
+}
+
+// Foundation reads these metadata rules from elements in the document head.
+meta.foundation-version {
+  font-family: "/5.5.0/"; }
+
+meta.foundation-mq-small {
+  font-family: "/only screen/";
+  width: 0; }
+
+meta.foundation-mq-small-only {
+  font-family: "/only screen and (max-width: 40em)/";
+  width: 0; }
+
+meta.foundation-mq-medium {
+  font-family: "/only screen and (min-width:40.063em)/";
+  width: 40.063em; }
+
+meta.foundation-mq-medium-only {
+  font-family: "/only screen and (min-width:40.063em) and (max-width:64em)/";
+  width: 40.063em; }
+
+meta.foundation-mq-large {
+  font-family: "/only screen and (min-width:64.063em)/";
+  width: 64.063em; }
+
+meta.foundation-mq-large-only {
+  font-family: "/only screen and (min-width:64.063em) and (max-width:90em)/";
+  width: 64.063em; }
+
+meta.foundation-mq-xlarge {
+  font-family: "/only screen and (min-width:90.063em)/";
+  width: 90.063em; }
+
+meta.foundation-mq-xlarge-only {
+  font-family: "/only screen and (min-width:90.063em) and (max-width:120em)/";
+  width: 90.063em; }
+
+meta.foundation-mq-xxlarge {
+  font-family: "/only screen and (min-width:120.063em)/";
+  width: 120.063em; }
+
+meta.foundation-data-attribute-namespace {
+  font-family: false; }
+
+
+// The intro animation creates a stacking context below the masthead, trapping
+// Foundation's fixed gallery overlay and its close control behind navigation.
+.club-page #main { animation: none; -webkit-animation: none; }
+.club-page .page { float: none; width: 100%; padding-inline-end: 0; }
+
+// Keep all navigation destinations visible, including on narrow screens.
+.club-nav {
+  .site-title {
+    font-family: $header-font-family;
+    font-size: clamp(1.6rem, 3vw, 2rem);
+    font-weight: bold;
+    line-height: 1.2;
+    display: block;
+    margin-bottom: 0.75rem;
+    color: $text-color;
+  }
+
+  .club-nav__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1.25rem;
+  }
+
+  .club-nav__links a {
+    display: block;
+    padding-block: 0.5rem;
+    color: $masthead-link-color;
+    border-bottom: 2px solid transparent;
+
+    &:hover, &:focus-visible {
+      color: $masthead-link-color-hover;
+      border-bottom-color: $primary-color;
+    }
+  }
+}
+
+.club-content {
+  .photo-albums { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-block: 1.5rem; }
+  .photo-collection { margin-block: 2rem; }
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 1.5rem;
+    figure { display: block; margin: 0; min-width: 0; }
+    a { display: block; width: 100%; }
+    img { display: block; width: 100%; height: 180px; object-fit: contain; background: #f2f3f3; border-radius: 4px; }
+    figcaption { margin-top: 0.5rem; font-size: 0.8rem; line-height: 1.4; overflow-wrap: anywhere; }
+  }
+}
+
+// Crop the baked-in black side padding in the presentation, keeping originals.
+.club-content {
+  .slide-photo-stage {
+    --photo-height: clamp(170px, 22vw, 280px);
+    height: var(--photo-height);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+  }
+  .photo-crop {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: min(100%, calc(var(--photo-ratio) * var(--photo-height)));
+    aspect-ratio: var(--photo-ratio);
+    flex: none;
+  }
+  .photo-crop img {
+    position: absolute;
+    top: 0;
+    left: var(--image-left);
+    width: var(--image-width);
+    max-width: none;
+    height: 100%;
+    border-radius: 0;
+  }
+  .slideshow-wrapper .orbit-container .orbit-slides-container > li .orbit-caption {
+    position: static;
+    min-height: 0;
+    background: #333;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    padding: 0.4rem 0.75rem;
+  }
+  .gallery-photo-stage {
+    --photo-height: 180px;
+    height: var(--photo-height);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2f3f3;
+  }
+}
+
+.club-content .slideshow-wrapper .orbit-container .photo-crop img {
+  max-width: none;
+}
+
+.club-content .slideshow-wrapper .orbit-container {
+  .orbit-prev, .orbit-next {
+    background: #333;
+    border-radius: 4px;
+    width: 44px;
+    height: 48px;
+    &:hover { background: #111; }
+    &:focus-visible { outline: 3px solid #007fa3; outline-offset: 3px; }
+  }
+  .orbit-prev { left: 8px; }
+  .orbit-next { right: 8px; }
+  .orbit-slide-number {
+    background: #333;
+    border-radius: 4px;
+    padding: 4px 8px;
+  }
+  .orbit-timer {
+    background: #333;
+    border-radius: 4px;
+    height: 24px;
+    padding: 4px 8px;
+    > span { top: 5px; right: 8px; }
+    &.paused > span { top: 5px; right: 4px; }
+    .orbit-progress { top: 6px; right: 16px; background: #fff; }
+  }
+}
+
+.club-content .slideshow-wrapper {
+  max-width: 640px;
+  margin-inline: auto;
+
+  .orbit-container .orbit-slides-container > li .orbit-caption {
+    text-align: center;
+  }
+}
+
+.club-content .slideshow-column { padding-inline: 0; }
+
+// Existing page content supplies its own headings.
+.club-page .page__inner-wrap > header { display: none; }
